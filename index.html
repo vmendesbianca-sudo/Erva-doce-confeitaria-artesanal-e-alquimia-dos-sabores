@@ -5,6 +5,7 @@
 <meta property="og:title" content="Erva-doce | Confeitaria Artesanal">
 <meta property="og:description" content="Confeitaria artesanal que une ervas, criatividade e afeto. Descubra a alquimia dos sabores e faça sua encomenda.">
 <meta property="og:image" content="https://vmendesbianca-sudo.github.io/Erva-doce-confeitaria-artesanal-e-alquimia-dos-sabores/capa.png">
+<meta property="og:image:secure_url" content="https://vmendesbianca-sudo.github.io/Erva-doce-confeitaria-artesanal-e-alquimia-dos-sabores/capa.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -123,6 +124,5 @@ function renderCart(){items.replaceChildren();let total=0;const lines=[];cart.fo
 document.querySelectorAll('#produtos .card').forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.className='cart-add';b.textContent='Adicionar ao carrinho';b.onclick=e=>{e.stopPropagation();cart.set(i,(cart.get(i)||0)+1);renderCart();document.querySelector('#added-name').textContent=sabores[i][0]+' — '+moeda(preco);added.showModal()};c.querySelector('.inside').append(b)});
 document.querySelector('#cart-open').onclick=()=>{renderCart();dlg.showModal()};document.querySelector('#cart-close').onclick=()=>dlg.close();document.querySelector('#added-more').onclick=()=>added.close();document.querySelector('#added-go').onclick=()=>{added.close();dlg.showModal()};toggle.addEventListener('click',()=>{document.documentElement.style.setProperty('--menu-top',(document.querySelector('#cabecalho').offsetHeight+4)+'px')});renderCart();
 </script></body></html>
-
 
 
